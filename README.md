@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **khatastroffik/khatastroffik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<img width="1920" height="1071" alt="GITHUB" src="https://github.com/user-attachments/assets/7e7c911b-98d7-4adc-8e83-f619bab3dfec" />
